@@ -1,6 +1,6 @@
 ## Hello i am Raghad :)
 
-<!--
+
 Computer Engineering Graduate.
 
 Focused on Embedded Systems & IoT, with interests in Hardware Engineering, Software Development, Computer Networking, and SQL.
