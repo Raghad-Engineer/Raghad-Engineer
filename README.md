@@ -21,13 +21,14 @@
 </div>
 
 
+
 Computer Engineering Graduate.
 
-Focused on Embedded Systems & IoT, with interests in Hardware Engineering, Software Development, Computer Networking, and SQL.
+Focused on **Embedded Systems & IoT**, with interests in **Artificial Intelligence, Hardware Engineering, Software Development, Computer Networking, and SQL**.
 
-Interested in microcontrollers, hardware-software integration, sensors, and building practical technology projects.
+Passionate about exploring microcontrollers, hardware-software integration, sensor technologies, and developing practical solutions through technology.
 
-Developed a graduation project: Smart Driving Safety System for Accident Prevention, integrating ESP32-based hardware, sensors, GPS, Firebase Realtime Database, and a mobile application.
+Developed **Smart Driving Safety System**, a graduation project focused on accident prevention, integrating ESP32-based hardware, multiple sensors, GPS tracking, Firebase Realtime Database, and an Android mobile application.
 
-Always learning, exploring, and building new things.
+Always learning, exploring new technologies, and turning ideas into reality. ✨
 
