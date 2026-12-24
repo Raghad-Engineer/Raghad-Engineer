@@ -21,7 +21,7 @@
 </div>
 
 
-
+----------------------------------------------------------------------------------------
 Computer Engineering Graduate.
 
 Focused on **Embedded Systems & IoT**, with interests in **Artificial Intelligence, Hardware Engineering, Software Development, Computer Networking, and SQL**.
