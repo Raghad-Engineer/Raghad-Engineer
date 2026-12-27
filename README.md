@@ -1,35 +1,29 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=28&duration=1200&pause=500&color=F48FB1&background=000000&center=true&vCenter=true&width=1000&height=110&lines=Welcome+to+my+GitHub+%E2%99%A1;Hi%2C+I'm+Raghad+_%3B;Computer+Engineer;Building+Ideas+Into+Reality+%E2%9C%A8" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=28&duration=1000&pause=400&color=F48FB1&background=000000&center=true&vCenter=true&width=1000&height=110&lines=Welcome+to+my+GitHub+%E2%99%A1;Hi%2C+I'm+Raghad+_%3B;Computer+Engineer;Building+Ideas+Into+Reality+%E2%9C%A8" />
 
 <br/>
 
-✦ &nbsp; AI &nbsp; · &nbsp; EMBEDDED SYSTEMS &nbsp; · &nbsp; IoT &nbsp; ✦
+✦ &nbsp; PROGRAMMING &nbsp; · &nbsp; AI &nbsp; · &nbsp; EMBEDDED SYSTEMS &nbsp; · &nbsp; IoT &nbsp; · &nbsp; SOFTWARE DEVELOPMENT &nbsp; · &nbsp; NETWORKING &nbsp; · &nbsp; DATABASES &nbsp; · &nbsp; ANDROID DEVELOPMENT &nbsp; ✦
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/raghad-al-dossari-a4506024a">
-<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=F48FB1" alt="LinkedIn"/>
+<img src="https://cdn.simpleicons.org/linkedin/F48FB1" width="28" alt="LinkedIn"/>
 </a>
-&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="mailto:rag.aldossari1@outlook.com">
-<img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=microsoftoutlook&logoColor=F48FB1" alt="Email"/>
+<img src="https://cdn.simpleicons.org/microsoftoutlook/F48FB1" width="28" alt="Email"/>
 </a>
 
 <br/><br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F48FB1&height=2&width=70" />
+
 </div>
-
----
-
-<div align="center">
 
 ### ♡ ABOUT ME
-
-</div>
 
 ```text
 > Computer Engineering Graduate
@@ -65,15 +59,16 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2" width="100%" />
+✦ &nbsp; Keep Learning &nbsp; · &nbsp; Keep Building &nbsp; · &nbsp; Keep Exploring &nbsp; ✦
 
-<br/>
+<br/><br/>
 
-**Thanks for stopping by!** ♡
+**Thanks for stopping by! ♡**
 
-<sub>Stay curious. Keep building. ✦</sub>
+<sub>Made with curiosity and a little bit of pink.</sub>
 
 </div>
+
 
 ----------------------------------------------------------------------------------------
 Computer Engineering Graduate.
