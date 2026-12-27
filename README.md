@@ -1,35 +1,42 @@
-&#x20;\<div align="center">
+html
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=26&duration=900&pause=350&color=F48FB1&center=true&vCenter=true&width=800&height=60&lines=Welcome+to+my+GitHub+%E2%99%A1](https://readme-typing-svg.demolab.com?font=Courier+Prime\&weight=700\&size=26\&duration=900\&pause=350\&color=F48FB1\&center=true\&vCenter=true\&width=800\&height=60\&lines=Welcome+to+my+GitHub+%E2%99%A1)" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=26&duration=900&pause=350&color=F48FB1&center=true&vCenter=true&width=800&height=60&lines=Welcome+to+my+GitHub+%E2%99%A1" />
 
-\<br/>
+<br/>
 
-\<img src="./assets/cat.png" width="180" alt="Pink Pixel Cat" />
+<!-- Replace with your cat image path -->
+<img src="./assets/cat.png" width="180" alt="Pink Pixel Cat" />
 
-\<br/>
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=25&duration=900&pause=350&color=F48FB1&center=true&vCenter=true&width=800&height=100&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Courier+Prime\&weight=700\&size=25\&duration=900\&pause=350\&color=F48FB1\&center=true\&vCenter=true\&width=800\&height=100\&lines=Hi%2C+I)'m+Raghad;Computer+Engineering+Graduate" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=25&duration=900&pause=350&color=F48FB1&center=true&vCenter=true&width=800&height=100&lines=Hi%2C+I'm+Raghad;Computer+Engineering+Graduate" />
 
-\<br/>
+<br/>
 
-\<a href="[https://www.linkedin.com/in/raghad-al-dossari-a4506024a](https://www.linkedin.com/in/raghad-al-dossari-a4506024a)"> \<img src="[https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=F48FB1](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge\&logo=linkedin\&logoColor=F48FB1)" alt="LinkedIn" /> \</a> \<a href="mailto\:rag.aldossari1\@outlook.com"> \<img src="[https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=F48FB1](https://img.shields.io/badge/Email-000000?style=for-the-badge\&logo=gmail\&logoColor=F48FB1)" alt="Email" /> \</a>
+<a href="https://www.linkedin.com/in/raghad-al-dossari-a4506024a">
+  <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=F48FB1" />
+</a>
+<a href="mailto:rag.aldossari1@outlook.com">
+  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=F48FB1" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## ♡ About Me
 
-\</div>
+</div>
 
 - Computer Engineering Graduate.
 - Passionate about technology and innovation.
 - Interested in both hardware and software.
 - Always curious. Always learning.
 
-\<div align="center">
+<div align="center">
 
 *Dream it. Build it. Make it real.* ✧
 
@@ -39,21 +46,21 @@
 
 ### Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=cpp,python&theme=dark](https://skillicons.dev/icons?i=cpp,python\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=cpp,python&theme=dark" />
 
 ### Embedded Systems & Development
 
-\<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi,androidstudio&theme=dark](https://skillicons.dev/icons?i=arduino,raspberrypi,androidstudio\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,androidstudio&theme=dark" />
 
 ### Tools & Technologies
 
-\<img src="[https://skillicons.dev/icons?i=firebase,mysql,git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=firebase,mysql,git,github,vscode,linux\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=firebase,mysql,git,github,vscode,linux&theme=dark" />
 
 ---
 
 ## ♡ Areas of Interest
 
-\</div>
+</div>
 
 - Embedded Systems
 - Artificial Intelligence (AI)
@@ -65,7 +72,7 @@
 - Android Development
 - Hardware Design
 
-\<div align="center">
+<div align="center">
 
 ---
 
@@ -73,15 +80,16 @@
 
 Artificial Intelligence · Embedded Systems · Emerging Technologies
 
-\<br/>
+<br/>
 
-✧･ﾟ: *✧･ﾟ:*
+✧･ﾟ: *✧･ﾟ:* 
 
 **Thanks for visiting my profile! ♡**
 
 *Made with curiosity and a little bit of pink.*
 
-\</div>
+</div>
+
 
 
 ----------------------------------------------------------------------------------------
