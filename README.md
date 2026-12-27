@@ -1,18 +1,25 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=28&duration=2500&pause=900&color=F48FB1&center=true&vCenter=true&width=1000&height=120&lines=Welcome+to+my+GitHub+%E2%99%A1;Hi%2C+I'm+Raghad+_%3B;Computer+Engineer;Building+Ideas+Into+Reality+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=28&duration=1200&pause=500&color=F48FB1&background=000000&center=true&vCenter=true&width=1000&height=110&lines=Welcome+to+my+GitHub+%E2%99%A1;Hi%2C+I'm+Raghad+_%3B;Computer+Engineer;Building+Ideas+Into+Reality+%E2%9C%A8" />
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:171319,50:F48FB1,100:171319&height=3&section=header" width="100%" />
-
-<br/>
-
-*Where hardware meets software, and curiosity meets innovation.*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2" width="100%" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-F48FB1?style=for-the-badge&logo=linkedin&logoColor=171319)](https://www.linkedin.com/in/raghad-al-dossari-a4506024a)
-[![Email](https://img.shields.io/badge/EMAIL-242424?style=for-the-badge&logo=microsoftoutlook&logoColor=F48FB1)](mailto:rag.aldossari1@outlook.com)
+✦ &nbsp; AI &nbsp; · &nbsp; EMBEDDED SYSTEMS &nbsp; · &nbsp; IoT &nbsp; ✦
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/raghad-al-dossari-a4506024a">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=F48FB1" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="mailto:rag.aldossari1@outlook.com">
+<img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=microsoftoutlook&logoColor=F48FB1" alt="Email"/>
+</a>
+
+<br/><br/>
 
 </div>
 
@@ -20,63 +27,53 @@
 
 <div align="center">
 
-## ♡ ABOUT ME
+### ♡ ABOUT ME
 
 </div>
 
-```yaml
-Name: Raghad
-Role: Computer Engineering Graduate
-Interests:
-  - Artificial Intelligence
-  - Embedded Systems & IoT
-  - Computer Networking
-  - Software Development
-  - Android Development
-  - SQL & Databases
+```text
+> Computer Engineering Graduate
+> Interested in technology, innovation & problem-solving.
+> Exploring the connection between hardware and software.
 
-Motto: "Dream it. Build it. Make it real."
+> Motto: Dream it. Build it. Make it real.
 ```
 
----
-
 <div align="center">
 
-## ✦ TECH UNIVERSE ✦
+✧ ──────────────── ✧
 
-### Languages & Development
+### ⚡ TECH STACK
 
-<img src="https://skillicons.dev/icons?i=cpp,python,androidstudio&theme=dark" />
+**Languages**
 
-### Hardware & Embedded Systems
+<img src="https://skillicons.dev/icons?i=cpp,python&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" />
+**Hardware & Development**
 
-### Tools & Technologies
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,androidstudio&theme=dark" />
+
+**Tools & Technologies**
 
 <img src="https://skillicons.dev/icons?i=firebase,mysql,git,github,vscode,linux&theme=dark" />
 
-</div>
+✧ ──────────────── ✧
 
----
+### ⟡ CURRENTLY EXPLORING
 
-<div align="center">
-
-## ⟡ CURRENTLY EXPLORING ⟡
-
-`Artificial Intelligence`  ·  `Embedded Systems`  ·  `Emerging Technologies`
+`Artificial Intelligence` · `Embedded Systems` · `IoT`
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:171319,50:F48FB1,100:171319&height=3&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2" width="100%" />
 
-### Thanks for visiting! ♡
+<br/>
 
-*Keep creating. Keep exploring. Keep building.*
+**Thanks for stopping by!** ♡
+
+<sub>Stay curious. Keep building. ✦</sub>
 
 </div>
-
-
 
 ----------------------------------------------------------------------------------------
 Computer Engineering Graduate.
