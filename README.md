@@ -5,9 +5,6 @@ html
 
 <br/>
 
-<!-- Replace with your cat image path -->
-<img src="./cat.png" width="180" alt="Pink Pixel Cat" />
-
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=25&duration=900&pause=350&color=F48FB1&center=true&vCenter=true&width=800&height=100&lines=Hi%2C+I'm+Raghad;Computer+Engineering+Graduate" />
@@ -18,9 +15,10 @@ html
   <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=F48FB1" />
 </a>
 <a href="mailto:rag.aldossari1@outlook.com">
-  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=F48FB1" />
+  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=outlook&logoColor=F48FB1" />
 </a>
-
+<!-- Replace with your cat image path -->
+<img src="./cat.png" width="180" alt="Pink Pixel Cat" />
 </div>
 
 ---
@@ -84,9 +82,9 @@ Artificial Intelligence · Embedded Systems · Emerging Technologies
 
 ✧･ﾟ: *✧･ﾟ:* 
 
-**Thanks for visiting my profile! ♡**
+**Thanks for stopping by! ♡**
 
-*Made with curiosity and a little bit of pink.*
+*Made with curiosity.*
 
 </div>
 
