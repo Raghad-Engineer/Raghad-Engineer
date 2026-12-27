@@ -1,25 +1,27 @@
 
 <div align="center">
 
-<!-- Animated Introduction -->
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=26&duration=1800&pause=900&color=F48FB1&center=true&vCenter=true&width=800&height=55&lines=Welcome+to+my+GitHub+%E2%99%A1;Hi%2C+I'm+Raghad;Computer+Engineering+Graduate&repeat=false" />
+<!-- Animated Welcome -->
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=26&duration=1800&pause=900&color=F48FB1&center=true&vCenter=true&width=850&height=65&lines=Welcome+to+my+GitHub+%E2%99%A1;Hi%2C+I'm+Raghad;Computer+Engineering+Graduate;Building+Ideas+Into+Reality+%E2%9C%A8&repeat=false" />
 
-<br/>
+<br/><br/><br/>
 
-<!-- Contact -->
+<!-- Social Links -->
 <a href="https://www.linkedin.com/in/raghad-al-dossari-a4506024a">
   <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=F48FB1" />
 </a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:rag.aldossari1@outlook.com">
   <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=outlook&logoColor=F48FB1" />
 </a>
 
-<br/><br/>
+<br/><br/><br/>
 
 <!-- Pixel Cat -->
 <img src="./cat.png" width="350" alt="Pink Pixel Cat" />
 
 </div>
+
 
 
 
