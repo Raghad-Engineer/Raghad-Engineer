@@ -17,7 +17,7 @@ html
 <br/><br/>
 
 <!-- Pixel Cat -->
-<img src="./cat.png" width="280" alt="Pink Pixel Cat" />
+<img src="./cat.png" width="350" alt="Pink Pixel Cat" />
 
 </div>
 
