@@ -1,14 +1,12 @@
 html
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=26&duration=1300&pause=700&color=F48FB1&center=true&vCenter=true&width=800&height=60&lines=Welcome+to+my+GitHub+%E2%99%A1" />
+<!-- Animated Introduction -->
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=26&duration=1800&pause=900&color=F48FB1&center=true&vCenter=true&width=800&height=55&lines=Welcome+to+my+GitHub+%E2%99%A1;Hi%2C+I'm+Raghad;Computer+Engineering+Graduate&repeat=false" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=25&duration=1300&pause=700&color=F48FB1&center=true&vCenter=true&width=800&height=100&lines=Hi%2C+I'm+Raghad;Computer+Engineering+Graduate" />
-
-<br/>
-
+<!-- Contact -->
 <a href="https://www.linkedin.com/in/raghad-al-dossari-a4506024a">
   <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=F48FB1" />
 </a>
@@ -18,9 +16,12 @@ html
 
 <br/><br/>
 
-<img src="./cat.png" width="180" alt="Pink Pixel Cat" />
+<!-- Pixel Cat -->
+<img src="./cat.png" width="280" alt="Pink Pixel Cat" />
 
 </div>
+
+
 
 ---
 ## ♡ About Me
