@@ -9,13 +9,14 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/raghad-al-dossari-a4506024a">
-<img src="https://cdn.simpleicons.org/linkedin/F48FB1" width="28" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="mailto:rag.aldossari1@outlook.com">
-<img src="https://cdn.simpleicons.org/microsoftoutlook/F48FB1" width="28" alt="Email"/>
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/raghad-al-dossari-a4506024a">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=F48FB1" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:rag.aldossari1@outlook.com">
+    <img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=F48FB1" alt="Email"/>
+  </a>
+</p>
 
 <br/><br/>
 
