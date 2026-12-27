@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=outlook&logoColor=F48FB1" />
 </a>
 
-<br/><br/>
+<br/>
 
 <!-- Pixel Cat -->
 <img src="./cat.png" width="350" alt="Pink Pixel Cat" />
