@@ -6,7 +6,7 @@ html
 <br/>
 
 <!-- Replace with your cat image path -->
-<img src="./assets/cat.png" width="180" alt="Pink Pixel Cat" />
+<img src="./cat.png" width="180" alt="Pink Pixel Cat" />
 
 <br/>
 
