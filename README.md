@@ -17,10 +17,10 @@ html
 <a href="mailto:rag.aldossari1@outlook.com">
   <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=outlook&logoColor=F48FB1" />
 </a>
+
+</div>
 <!-- Replace with your cat image path -->
 <img src="./cat.png" width="180" alt="Pink Pixel Cat" />
-</div>
-
 ---
 
 <div align="center">
