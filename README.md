@@ -1,78 +1,90 @@
+
 <div align="center">
 
-  <img src="https://demolab.com" alt="Typing SVG" />
+<!-- INTRO -->
 
-  <br/>
-
-  <img src="https://komarev.com" alt="Profile Views" />
-
-  <br/><br/>
-
-  <sub>✦ &nbsp; PROGRAMMING &nbsp; · &nbsp; AI &nbsp; · &nbsp; EMBEDDED SYSTEMS &nbsp; · &nbsp; IoT &nbsp; · &nbsp; SOFTWARE DEVELOPMENT &nbsp; · &nbsp; NETWORKING &nbsp; · &nbsp; DATABASES &nbsp; · &nbsp; ANDROID DEVELOPMENT &nbsp; ✦</sub>
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=25&duration=900&pause=350&color=F48FB1&center=true&vCenter=true&width=800&height=100&lines=Welcome+to+my+GitHub+%E2%99%A1;Hi%2C+I'm+Raghad+_%3B;Computer+Engineering+Graduate" />
 
 <br/>
 
-<div align="center">
-  <img src="https://vercel.app" alt="Divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F48FB1&height=2&section=header&width=45" width="45%" />
+
+<br/><br/>
+
+<!-- SOCIAL ICONS -->
+
+<a href="https://www.linkedin.com/in/raghad-al-dossari-a4506024a">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=F48FB1" height="32" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;
+<a href="mailto:rag.aldossari1@outlook.com">
+<img src="https://img.shields.io/badge/Outlook-000000?style=for-the-badge&logo=microsoftoutlook&logoColor=F48FB1" height="32" alt="Email"/>
+</a>
+
+<br/><br/>
+
+✦ ──────────────── ✦
+
+<br/>
+
 </div>
+
+<!-- ABOUT -->
+
+<div align="center">
 
 ### ♡ ABOUT ME
 
+</div>
+
 ```text
-> Role:     Computer Engineering Graduate
-> Focus:    Embedded Systems & IoT | AI | Hardware Engineering | SQL | Networking
-> Passion:  Microcontrollers, hardware-software integration & sensor technologies
-> Project:  Smart Driving Safety System (ESP32, sensors, GPS, Firebase & Android app)
-> Motto:    Dream it. Build it. Make it real.
+> Computer Engineering Graduate
+> Passionate about technology and innovation.
+> Interested in both hardware and software.
+> Always curious. Always learning.
 ```
 
 <div align="center">
 
-  <h3>Stats & Activity</h3>
+✧ ──────────────── ✧
 
-  <img height="170" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="170" src="https://vercel.app" alt="Top Languages" />
+### ⚡ AREAS OF INTEREST
 
-  <br/><br/>
+`Programming` · `Artificial Intelligence` · `Embedded Systems`
 
-  <img src="https://demolab.com" alt="GitHub Streak" />
+`IoT` · `Software Development` · `Networking` · `SQL`
 
-  <br/><br/>
-
-  <img width="92%" src="https://vercel.app" alt="Activity Graph" />
-
-</div>
+`Android Development` · `Hardware Design`
 
 <br/>
 
-<div align="center">
-  <img src="https://vercel.app" alt="Divider" />
-</div>
+### ⌘ TECH STACK
 
-<div align="center">
+**Programming**
 
-  <h3>Tech Stack</h3>
+<img src="https://skillicons.dev/icons?i=cpp,python&theme=dark" />
 
-  <img src="https://skillicons.dev" alt="Tech Stack" />
+**Embedded & Development**
 
-  <br/><br/>
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,androidstudio&theme=dark" />
 
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="mailto:rag.aldossari1@outlook.com">
-    <img src="https://shields.io" alt="Email" />
-  </a>
+**Tools & Technologies**
 
-  <br/><br/>
+<img src="https://skillicons.dev/icons?i=firebase,mysql,git,github,vscode,linux&theme=dark" />
 
-  <sub>Artificial Intelligence · Embedded Systems · IoT · Keep Learning · Keep Building · Keep Exploring</sub>
+<br/>
 
-  <br/>
+✧ ──────────────── ✧
 
-  <sub>Made with curiosity and a little bit of pink. ♡</sub>
+### ✦ CURRENTLY EXPLORING
+
+Artificial Intelligence · Embedded Systems · New Technologies
+
+<br/><br/>
+
+**Thanks for visiting my profile ♡**
+
+<sub>Made with curiosity and a little bit of pink.</sub>
 
 </div>
 
