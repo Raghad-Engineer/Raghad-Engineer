@@ -45,7 +45,7 @@
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,python&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,python,java&theme=dark" />
 
 ### Embedded Systems & Development
 
