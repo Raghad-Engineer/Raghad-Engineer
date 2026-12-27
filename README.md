@@ -1,4 +1,4 @@
-```html
+html
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=26&duration=900&pause=350&color=F48FB1&center=true&vCenter=true&width=800&height=60&lines=Welcome+to+my+GitHub+%E2%99%A1" />
@@ -89,7 +89,6 @@ Artificial Intelligence · Embedded Systems · Emerging Technologies
 *Made with curiosity and a little bit of pink.*
 
 </div>
-```
 
 ----------------------------------------------------------------------------------------
 Computer Engineering Graduate.
