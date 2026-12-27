@@ -5,6 +5,7 @@ html
 
 <br/>
 
+
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=25&duration=900&pause=350&color=F48FB1&center=true&vCenter=true&width=800&height=100&lines=Hi%2C+I'm+Raghad;Computer+Engineering+Graduate" />
@@ -19,12 +20,12 @@ html
 </a>
 
 </div>
+
+---
 <!-- Replace with your cat image path -->
 <img src="./cat.png" width="180" alt="Pink Pixel Cat" />
----
-
 <div align="center">
-
+---
 ## ♡ About Me
 
 </div>
