@@ -8,10 +8,6 @@
 
   <br/><br/>
 
-  <img src="https://giphy.com" width="160" alt="Cute Cat" />
-
-  <br/><br/>
-
   <sub>✦ &nbsp; PROGRAMMING &nbsp; · &nbsp; AI &nbsp; · &nbsp; EMBEDDED SYSTEMS &nbsp; · &nbsp; IoT &nbsp; · &nbsp; SOFTWARE DEVELOPMENT &nbsp; · &nbsp; NETWORKING &nbsp; · &nbsp; DATABASES &nbsp; · &nbsp; ANDROID DEVELOPMENT &nbsp; ✦</sub>
 
 </div>
@@ -77,40 +73,6 @@
   <br/>
 
   <sub>Made with curiosity and a little bit of pink. ♡</sub>
-
-</div>
-
-✧ ──────────────── ✧
-
-### ⚡ TECH STACK
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=cpp,python&theme=dark" />
-
-**Hardware & Development**
-
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,androidstudio&theme=dark" />
-
-**Tools & Technologies**
-
-<img src="https://skillicons.dev/icons?i=firebase,mysql,git,github,vscode,linux&theme=dark" />
-
-✧ ──────────────── ✧
-
-### ⟡ CURRENTLY EXPLORING
-
-`Artificial Intelligence` · `Embedded Systems` · `IoT`
-
-<br/>
-
-✦ &nbsp; Keep Learning &nbsp; · &nbsp; Keep Building &nbsp; · &nbsp; Keep Exploring &nbsp; ✦
-
-<br/><br/>
-
-**Thanks for stopping by! ♡**
-
-<sub>Made with curiosity and a little bit of pink.</sub>
 
 </div>
 
