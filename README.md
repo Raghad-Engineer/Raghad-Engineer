@@ -1,14 +1,11 @@
 html
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=26&duration=900&pause=350&color=F48FB1&center=true&vCenter=true&width=800&height=60&lines=Welcome+to+my+GitHub+%E2%99%A1" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=26&duration=1300&pause=700&color=F48FB1&center=true&vCenter=true&width=800&height=60&lines=Welcome+to+my+GitHub+%E2%99%A1" />
 
 <br/>
 
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=25&duration=900&pause=350&color=F48FB1&center=true&vCenter=true&width=800&height=100&lines=Hi%2C+I'm+Raghad;Computer+Engineering+Graduate" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=25&duration=1300&pause=700&color=F48FB1&center=true&vCenter=true&width=800&height=100&lines=Hi%2C+I'm+Raghad;Computer+Engineering+Graduate" />
 
 <br/>
 
@@ -19,12 +16,12 @@ html
   <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=outlook&logoColor=F48FB1" />
 </a>
 
+<br/><br/>
+
+<img src="./cat.png" width="180" alt="Pink Pixel Cat" />
+
 </div>
 
----
-<!-- Replace with your cat image path -->
-<img src="./cat.png" width="180" alt="Pink Pixel Cat" />
-<div align="center">
 ---
 ## ♡ About Me
 
