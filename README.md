@@ -2,7 +2,7 @@
 <div align="center">
 <br/>
 <!-- Animated Welcome -->
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=50&duration=1800&pause=900&color=F48FB1&center=true&vCenter=true&width=850&height=65&lines=Hi%2C+I'm+Raghad;Welcome+to+my+GitHub+%E2%99%A1;Computer+Engineering+Graduate;Building+Ideas+Into+Reality+%E2%9C%A8&repeat=false" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=45&duration=1800&pause=900&color=F48FB1&center=true&vCenter=true&width=850&height=65&lines=Hi%2C+I'm+Raghad;Welcome+to+my+GitHub+%E2%99%A1;Computer+Engineering+Graduate;Building+Ideas+Into+Reality+%E2%9C%A8&repeat=false" />
 
 <br/><br/>
 
